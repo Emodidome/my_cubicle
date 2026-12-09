@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+HostSite/
+/site/
+
+# Local configuration
+.env
+.env.*
+!.env.example

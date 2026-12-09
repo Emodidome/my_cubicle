@@ -1,19 +1,12 @@
 # Mayowa's portfolio
 
-A minimal portfolio landing page. Flask renders the page locally from `templates/index.html`; GitHub Pages publishes a static copy because it does not run Flask.
+A minimal portfolio landing page. I've been involved in a lot of stuff and each time people wanna see smth, I be digging thru my galleries and what not. 
+No more of that. Keeping it real basic for now. 
 
-## Run locally
+Flask renders the page locally from `templates/index.html`; GitHub Pages publishes a static copy because it does not run Flask.
 
-From the project folder in PowerShell:
 
-```powershell
-py -m venv .venv
-.\.venv\Scripts\Activate.ps1
-python -m pip install -r requirements.txt
-python server.py
-```
-
-Open <http://127.0.0.1:5000>.
+Note to self on GitHub hosting. 
 
 ## Publish with GitHub Pages
 

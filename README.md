@@ -1,4 +1,4 @@
-# Mayowa's portfolio
+# Mayowa's Cubicle.
 
 A minimal portfolio landing page. I've been involved in a lot of stuff and each time people wanna see smth, I be digging thru my galleries and what not. 
 No more of that. Keeping it real basic for now. 
